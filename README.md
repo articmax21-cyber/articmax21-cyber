@@ -12,5 +12,5 @@ Here are some ideas to get you started:
 - 🔭 I’m currently working on my first home lab
 - 🌱 I’m currently learning python3
 - 👯 I’m looking to collaborate on pen testing 
-- 🤔 I’m looking for help for advaice hot to get in cyber security 
+- 🤔 I’m looking for help for advaice how to get in cyber security 
 
